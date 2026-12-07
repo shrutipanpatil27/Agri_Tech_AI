@@ -1,0 +1,1 @@
+"""KrishiSetu AI backend application."""
